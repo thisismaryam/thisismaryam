@@ -14,7 +14,6 @@ Hi, I'm Maryam! I'm a Computer Systems Engineering graduate from UET Peshawar (2
 
 - 💼 Associate AI Engineer at Croven AI
 - 🤖 I build AI apps: agents, RAG chatbots, voice assistants and LLM evaluation
-- 🗣️ I speak English, Urdu and Pashto
 
 ## 💻 Tech stack
 
