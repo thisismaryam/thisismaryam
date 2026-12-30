@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="./banner.svg" alt="Maryam Zaman, AI Engineering" width="100%" />
+  <img src="./banner.jpg" alt="Maryam Zaman, AI Engineering" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://maryam-zaman-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-d6246c?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/maryam-zaman-20ba02282/"><img src="https://img.shields.io/badge/LinkedIn-a3174b?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:maryam.zaman678@gmail.com"><img src="https://img.shields.io/badge/Email-7a1235?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://maryam-zaman-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6c4a9e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/maryam-zaman-20ba02282/"><img src="https://img.shields.io/badge/LinkedIn-3d4a80?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:maryam.zaman678@gmail.com"><img src="https://img.shields.io/badge/Email-b4637a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-## 🌸 About me
+## 🌙 About me
 
 Hi, I'm Maryam! I'm a Computer Systems Engineering graduate from UET Peshawar (2026), based in Peshawar, Pakistan.
 
@@ -16,7 +16,7 @@ Hi, I'm Maryam! I'm a Computer Systems Engineering graduate from UET Peshawar (2
 - 🤖 I build AI apps: agents, RAG chatbots, voice assistants and LLM evaluation
 - 🗣️ I speak English, Urdu and Pashto
 
-## 🎀 Tech stack
+## 💻 Tech stack
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,cs,html,css" alt="Python, JavaScript, TypeScript, C, C++, C#, HTML, CSS" />
@@ -27,7 +27,7 @@ Hi, I'm Maryam! I'm a Computer Systems Engineering graduate from UET Peshawar (2
 
 **AI:** LangChain · LangGraph · RAG · FAISS · FastEmbed · Groq · Hugging Face · TensorFlow.js
 
-## 💖 Featured projects
+## ✨ Featured projects
 
 | Project | What it does | Built with |
 | --- | --- | --- |
